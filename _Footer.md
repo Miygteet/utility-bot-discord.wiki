@@ -1,0 +1,1 @@
+![Bot Availability](https://img.shields.io/badge/Bot%20Status-Online-Green?logo=discord)
