@@ -1,0 +1,1 @@
+Utility Bot does not sell any personal information or private information nor collects any.
